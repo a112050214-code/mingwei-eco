@@ -8,12 +8,11 @@
 
 'use strict';
 
-/* TODO: 上線前替換為實際聯絡電話與官方 LINE 帳號連結 */
 const SITE_CONFIG = {
   companyName: '洺葳環保有限公司',
   lineUrl: 'https://line.me/ti/p/@mingwei-eco',
-  phoneDisplay: '0800-000-000',
-  phoneTel: 'tel:0800000000'
+  phoneDisplay: '07-6218337',
+  phoneTel: 'tel:076218337'
 };
 
 /**
